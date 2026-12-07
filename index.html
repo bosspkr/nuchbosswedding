@@ -36,7 +36,7 @@ input[type=text],textarea{padding:12px;border:1.5px solid var(--line);border-rad
 .cd p{margin:0}.cd .n{font-family:'Archivo Black',sans-serif;font-size:30px}
 .row{display:grid;grid-template-columns:72px 1fr 72px;padding:14px 16px;border-top:1px solid #F6DCE4;align-items:center}
 .row .t{font-family:'Archivo Black',sans-serif;font-size:16px;color:var(--pink)}
-.video{position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:var(--navy)}
+.video{position:relative;width:100%;max-width:340px;margin:0 auto;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:var(--navy)}
 .video iframe,.video video{position:absolute;inset:0;width:100%;height:100%;border:0}
 .hidden{display:none!important}
 </style>
@@ -186,7 +186,7 @@ const CONFIG = {
   // URL ของ Google Apps Script (Deploy > Web app) ที่รับข้อมูลลงทะเบียน
   RSVP_ENDPOINT: 'https://script.google.com/macros/s/AKfycbzjAwBjH9FheANh4QwLmUdj7cmp3mysVfY4QDo-hURj-t3RKfiKNKkNPzQGMGLM9sM/exec',
   // วิดีโอ: ใส่ YouTube video ID (เช่น 'dQw4w9WgXcQ') หรือชื่อไฟล์ MP4 ในโฟลเดอร์นี้ (เช่น 'invite.mp4')
-  VIDEO: '',
+  VIDEO: '9RrVsxNesxE',
   // ข้อความติดต่อสอบถาม (เว้นว่างเพื่อซ่อน)
   CONTACT: '',
   MAX_GUESTS: 10
